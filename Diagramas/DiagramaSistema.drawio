@@ -1,0 +1,80 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36" version="26.1.0">
+  <diagram name="Página-1" id="S95UPff4G-8SdtkjPlNt">
+    <mxGraphModel dx="792" dy="771" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="U05nZHKd1_IRLah0j8WD-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="pROC10qubtOfmkvIk465-1" target="pROC10qubtOfmkvIk465-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="U05nZHKd1_IRLah0j8WD-5" value="Responden&amp;nbsp;&lt;div&gt;cuestionarios&lt;/div&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="U05nZHKd1_IRLah0j8WD-4">
+          <mxGeometry x="0.0429" y="-2" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pROC10qubtOfmkvIk465-1" value="&lt;div style=&quot;line-height: 100%; padding-top: 40px;&quot;&gt;Ciudadanos e Instituciones&lt;/div&gt;" style="shape=actor;whiteSpace=wrap;html=1;fillColor=light-dark(#7c0000, #ffadcd);strokeColor=light-dark(#7c0000, #ffc5c5);fontColor=#ffffff;" parent="1" vertex="1">
+          <mxGeometry x="100" y="650" width="80" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="pROC10qubtOfmkvIk465-3" value="Sistema de visualización de datos (Web)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#a41717, #FF9281);fontColor=#ffffff;strokeColor=light-dark(#ffffff, #ffc5c5);" parent="1" vertex="1">
+          <mxGeometry x="300" y="290" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="pROC10qubtOfmkvIk465-4" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" parent="1" source="U05nZHKd1_IRLah0j8WD-2" target="pROC10qubtOfmkvIk465-3" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="420" y="400" as="sourcePoint" />
+            <mxPoint x="470" y="350" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pROC10qubtOfmkvIk465-5" value="Visualizan" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="pROC10qubtOfmkvIk465-4" vertex="1" connectable="0">
+          <mxGeometry x="-0.02" y="4" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pROC10qubtOfmkvIk465-6" value="Sistema de visualización de datos" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#999999, #7f7f7f);strokeColor=#314354;fontColor=#ffffff;" parent="1" vertex="1">
+          <mxGeometry x="320" y="410" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="pROC10qubtOfmkvIk465-7" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" parent="1" source="pROC10qubtOfmkvIk465-6" target="pROC10qubtOfmkvIk465-3" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="420" y="400" as="sourcePoint" />
+            <mxPoint x="470" y="350" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pROC10qubtOfmkvIk465-12" value="Envía/Actualiza datos" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="pROC10qubtOfmkvIk465-7" vertex="1" connectable="0">
+          <mxGeometry x="0.2333" y="3" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pROC10qubtOfmkvIk465-8" value="Sistema de guardado/procesamiento de datos" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#999999, #ededed);strokeColor=light-dark(#191919, #ededed);fontColor=light-dark(#ffffff, #ededed);" parent="1" vertex="1">
+          <mxGeometry x="290" y="540" width="180" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="pROC10qubtOfmkvIk465-9" value="Sistema de recolección de datos" style="rounded=0;whiteSpace=wrap;html=1;fontColor=light-dark(#ffffff, #ededed);fillColor=light-dark(#999999, #ededed);" parent="1" vertex="1">
+          <mxGeometry x="320" y="670" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="pROC10qubtOfmkvIk465-10" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" parent="1" source="pROC10qubtOfmkvIk465-8" target="pROC10qubtOfmkvIk465-6" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="420" y="400" as="sourcePoint" />
+            <mxPoint x="470" y="350" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pROC10qubtOfmkvIk465-14" value="Envía datos procesados" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="pROC10qubtOfmkvIk465-10" vertex="1" connectable="0">
+          <mxGeometry x="-0.0857" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pROC10qubtOfmkvIk465-11" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" parent="1" source="pROC10qubtOfmkvIk465-9" target="pROC10qubtOfmkvIk465-8" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="420" y="400" as="sourcePoint" />
+            <mxPoint x="470" y="350" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pROC10qubtOfmkvIk465-13" value="Envía datos en crudo" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="pROC10qubtOfmkvIk465-11" vertex="1" connectable="0">
+          <mxGeometry x="-0.1273" y="1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="U05nZHKd1_IRLah0j8WD-2" value="&lt;div style=&quot;line-height: 100%; padding-top: 40px;&quot;&gt;JCLM&lt;/div&gt;" style="shape=actor;whiteSpace=wrap;html=1;fillColor=light-dark(#7c0000, #ffadcd);strokeColor=light-dark(#7c0000, #ffc5c5);fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="340" y="100" width="80" height="100" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

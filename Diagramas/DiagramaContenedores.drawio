@@ -1,0 +1,115 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36" version="26.1.0">
+  <diagram name="Página-1" id="rWltJdFQKCaBIyt9pyg8">
+    <mxGraphModel dx="792" dy="771" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="X9yVsKBI9WRAUz72Vzpx-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryPerimeter=0;" edge="1" parent="1" source="X9yVsKBI9WRAUz72Vzpx-21" target="X9yVsKBI9WRAUz72Vzpx-27">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="355" y="350" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="X9yVsKBI9WRAUz72Vzpx-9" value="Visitan la web con https" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="X9yVsKBI9WRAUz72Vzpx-8">
+          <mxGeometry x="-0.0182" y="-1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="X9yVsKBI9WRAUz72Vzpx-1" value="Ciudadano e Instituciones" style="shape=actor;whiteSpace=wrap;html=1;spacingBottom=0;spacingTop=40;strokeColor=light-dark(#7c0000, #ededed);fillColor=light-dark(#7c0000, #ededed);fontColor=#FFFFFF;" vertex="1" parent="1">
+          <mxGeometry x="25" y="500" width="90" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="X9yVsKBI9WRAUz72Vzpx-3" value="Backend API&lt;div&gt;(Flask/Witress)&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fontColor=light-dark(#ffffff, #ededed);fillColor=light-dark(#ca3030, #ededed);" vertex="1" parent="1">
+          <mxGeometry x="294" y="800" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="X9yVsKBI9WRAUz72Vzpx-5" value="Servicio ETL(Python)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#ca3030, #ededed);fontColor=#FFFFFF;" vertex="1" parent="1">
+          <mxGeometry x="510" y="800" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="X9yVsKBI9WRAUz72Vzpx-6" value="PowerBI" style="rounded=0;whiteSpace=wrap;html=1;fontColor=#FFFFFF;fillColor=light-dark(#ca3030, #ededed);" vertex="1" parent="1">
+          <mxGeometry x="295" y="540" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="X9yVsKBI9WRAUz72Vzpx-10" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="X9yVsKBI9WRAUz72Vzpx-6" target="X9yVsKBI9WRAUz72Vzpx-27">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="380" y="680" as="sourcePoint" />
+            <mxPoint x="355" y="460" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="X9yVsKBI9WRAUz72Vzpx-11" value="Envia/Actualiza datos a&amp;nbsp;&lt;div&gt;través de PowerBI Servide&lt;/div&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];strokeColor=light-dark(#7c0000, #ededed);" vertex="1" connectable="0" parent="X9yVsKBI9WRAUz72Vzpx-10">
+          <mxGeometry y="1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="X9yVsKBI9WRAUz72Vzpx-12" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="X9yVsKBI9WRAUz72Vzpx-6" target="X9yVsKBI9WRAUz72Vzpx-17">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="380" y="780" as="sourcePoint" />
+            <mxPoint x="355" y="670" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="X9yVsKBI9WRAUz72Vzpx-13" value="Actualiza gráficas / recolecta infromación con un conector ODBC" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fillColor=light-dark(#ca3030, #ededed);" vertex="1" connectable="0" parent="X9yVsKBI9WRAUz72Vzpx-12">
+          <mxGeometry x="-0.1714" y="1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="X9yVsKBI9WRAUz72Vzpx-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="X9yVsKBI9WRAUz72Vzpx-14" target="X9yVsKBI9WRAUz72Vzpx-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="X9yVsKBI9WRAUz72Vzpx-16" value="Manda respuestas por http&lt;div&gt;a través de PowerAutomate&lt;/div&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="X9yVsKBI9WRAUz72Vzpx-15">
+          <mxGeometry x="-0.0435" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="X9yVsKBI9WRAUz72Vzpx-14" value="Cuestionarios&lt;div&gt;(MicrosoftForm)&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=light-dark(#999999, #ededed);fillColor=light-dark(#999999, #ededed);fontColor=#FFFFFF;" vertex="1" parent="1">
+          <mxGeometry x="10" y="800" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="X9yVsKBI9WRAUz72Vzpx-17" value="Base de datos (MySQL)" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fontColor=light-dark(#ffffff, #ededed);fillColor=light-dark(#ca3030, #ededed);" vertex="1" parent="1">
+          <mxGeometry x="320" y="660" width="70" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="X9yVsKBI9WRAUz72Vzpx-18" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="X9yVsKBI9WRAUz72Vzpx-1" target="X9yVsKBI9WRAUz72Vzpx-14">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="330" y="530" as="sourcePoint" />
+            <mxPoint x="380" y="480" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="70" y="630" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="X9yVsKBI9WRAUz72Vzpx-19" value="Responde a" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="X9yVsKBI9WRAUz72Vzpx-18">
+          <mxGeometry x="0.1579" y="-1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="X9yVsKBI9WRAUz72Vzpx-21" value="JCLM" style="shape=actor;whiteSpace=wrap;html=1;spacingBottom=0;spacingTop=40;fontColor=light-dark(#ffffff, #ededed);fillColor=light-dark(#7c0000, #ededed);strokeColor=light-dark(#7c0000, #ededed);" vertex="1" parent="1">
+          <mxGeometry x="310" y="130" width="90" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="X9yVsKBI9WRAUz72Vzpx-22" value="" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="X9yVsKBI9WRAUz72Vzpx-3" target="X9yVsKBI9WRAUz72Vzpx-5">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="330" y="560" as="sourcePoint" />
+            <mxPoint x="380" y="510" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="X9yVsKBI9WRAUz72Vzpx-23" value="Limpia los&amp;nbsp;&lt;div&gt;datos en&lt;/div&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="X9yVsKBI9WRAUz72Vzpx-22">
+          <mxGeometry x="-0.0417" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="X9yVsKBI9WRAUz72Vzpx-24" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="X9yVsKBI9WRAUz72Vzpx-5" target="X9yVsKBI9WRAUz72Vzpx-17">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="330" y="530" as="sourcePoint" />
+            <mxPoint x="380" y="480" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="570" y="710" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="X9yVsKBI9WRAUz72Vzpx-25" value="Guarda los datos en" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="X9yVsKBI9WRAUz72Vzpx-24">
+          <mxGeometry x="0.3586" y="1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <object placeholders="1" c4Name="" c4Type="Container" c4Technology="Plataforma personalizada" c4Description="Plataforma Web" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%:&amp;nbsp;%c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font&gt;%c4Description%&lt;/font&gt;&lt;/font&gt;&lt;/div&gt;" id="X9yVsKBI9WRAUz72Vzpx-27">
+          <mxCell style="shape=mxgraph.c4.webBrowserContainer2;whiteSpace=wrap;html=1;boundedLbl=1;rounded=0;labelBackgroundColor=none;strokeColor=light-dark(#b62b2b, #319ad3);strokeColor2=#0E7DAD;fontSize=12;align=center;metaEdit=1;points=[[0.5,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.5,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];resizable=0;fillColor=light-dark(#ca3030, #ededed);textShadow=0;fontColor=light-dark(#ffffff, #ededed);" vertex="1" parent="1">
+            <mxGeometry x="234" y="310" width="240" height="160" as="geometry" />
+          </mxCell>
+        </object>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
