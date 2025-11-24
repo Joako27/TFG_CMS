@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <base target="_top">
+    <?!= include('styles'); ?>
+  </head>
+  <body>
+    <div class="form-container">
+      <h2>Formulario de Registro</h2>
+
+      <label>Tipo de usuario:</label>
+      <select id="tipoUsuario" onchange="mostrarCampos()">
+        <option value="Ciudadano">Ciudadano</option>
+        <option value="Empresa">Empresa</option>
+      </select>
+
+      <div id="empresaCampos" style="display:none;">
+        <label>Tipo de empresa:</label>
+        <select id="tipoEmpresa" onchange="cargarEmpresas()">
+          <option value="Publica">Pública</option>
+          <option value="Privada">Privada</option>
+        </select>
+
+        <label>Nombre de empresa:</label>
+        <select id="nombreEmpresa"></select>
+
+        <label>Contraseña:</label>
+        <input type="password" id="contraseña">
+      </div>
+
+      <label>Comunidad:</label>
+      <select id="comunidad" onchange="cargarMunicipios()"></select>
+
+      <label>Municipio:</label>
+      <select id="municipio" onchange="cargarLocalidades()"></select>
+
+      <label>Localidad:</label>
+      <select id="localidad"></select>
+      
+
+      <button onclick="enviar()">Enviar</button>
+    </div>
+  </body>
+  <script>
+      document.addEventListener("DOMContentLoaded", function() {
+        cargarComunidades();
+      });
+      function cargarComunidades() {
+        google.script.run.withSuccessHandler(function(comunidades) {
+          document.getElementById('comunidad').innerHTML =
+            comunidades.map(c => `<option value="${c}">${c}</option>`).join('');
+        }).obtenerComunidades();
+      }
+
+      function cargarMunicipios() {
+        const comunidad = document.getElementById('comunidad').value;
+        google.script.run.withSuccessHandler(function(municipios) {
+          document.getElementById('municipio').innerHTML =
+            municipios.map(m => `<option value="${m}">${m}</option>`).join('');
+        }).obtenerMunicipios(comunidad);
+      }
+
+      function cargarLocalidades() {
+        const municipio = document.getElementById('municipio').value;
+        google.script.run.withSuccessHandler(function(localidades) {
+          document.getElementById('localidad').innerHTML =
+            localidades.map(l => `<option value="${l}">${l}</option>`).join('');
+        }).obtenerLocalidades(municipio);
+      }
+
+      function cargarEmpresas() {
+        const tipo = document.getElementById('tipoEmpresa').value;
+        google.script.run.withSuccessHandler(function(empresas) {
+          document.getElementById('nombreEmpresa').innerHTML =
+            empresas.map(e => `<option value="${e}">${e}</option>`).join('');
+        }).obtenerEmpresas(tipo);
+      }
+
+      function mostrarCampos() {
+        const tipo = document.getElementById('tipoUsuario').value;
+        document.getElementById('empresaCampos').style.display = tipo === 'Empresa' ? 'block' : 'none';
+      }
+
+      function enviar() {
+        const tipo = document.getElementById('tipoUsuario').value;
+        const datos = {
+          tipoUsuario: tipo,
+          comunidad: document.getElementById('comunidad').value,
+          municipio: document.getElementById('municipio').value,
+          localidad: document.getElementById('localidad').value
+        };
+
+        if (tipo === 'Empresa') {
+          datos.tipoEmpresa = document.getElementById('tipoEmpresa').value;
+          datos.nombreEmpresa = document.getElementById('nombreEmpresa').value;
+          datos.contraseña = document.getElementById('contraseña').value;
+        }
+
+        google.script.run.withSuccessHandler(function(respuesta) {
+          alert('Formulario enviado:\n' + respuesta);
+        }).enviarFormulario(datos);
+      }
+    </script>
+</html>
